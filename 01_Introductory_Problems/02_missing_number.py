@@ -1,6 +1,6 @@
 n = int(input())
 
-numbers = sorted(list(map(int, input().split())))
+numbers = set(list(map(int, input().split())))
 
 total_actual_numbers = [number for number in range(1, n + 1)]
 
